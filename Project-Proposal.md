@@ -35,12 +35,17 @@ I prefer to use MVC vs Spring MVC as I am more comfortable with MVC. If granted 
 The technologies I intend to use are as follows:
 * NetBeans IDE
 * Scene Builder
-These two technologies are able to be fully integrated as I have used them both before. My main concern is that I will be granted permission to use MVC and not Spring MVC as using Spring MVC while trying to integrate a JavaFX FXML project would bring complications to this idea. With Scene Builder, any work / edits made to a Java FXML project can be exported and then imported into NetBeans. When a JavaFX FXML project has been created in NetBeans, I can choose the Open tab to edit the FXML file with the Scene Builder tool or choose Edit to edit the FXML file with the NetBeans FXML editor; refer to Figure 1.1 below. Also, if a user right-clicks the node for the FXML file and chooses Open, then NetBeans will automatically locate the latest installed Scene Builder on the current system and the Scene Builder window will appear on top of the NetBeans window. Refer to the Figure 1.2 below. For more details on the integration of NetBeans and Scene Builder, refer to the following link: https://docs.oracle.com/javafx/scenebuilder/1/use_java_ides/sb-with-nb.htm
 
-Figure 1.1 - Opening FXML File from NetBeans IDE
+These two technologies are able to be fully integrated as I have used them both before. My main concern is that I will be granted permission to use MVC and not Spring MVC as using Spring MVC while trying to integrate a JavaFX FXML project would bring complications to this idea. With Scene Builder, any work / edits made to a Java FXML project can be exported and then imported into NetBeans. When a JavaFX FXML project has been created in NetBeans, I can choose the Open tab to edit the FXML file with the Scene Builder tool or choose Edit to edit the FXML file with the NetBeans FXML editor; refer to Figure 1.1 below. Also, if a user right-clicks the node for the FXML file and chooses Open, then NetBeans will automatically locate the latest installed Scene Builder on the current system and the Scene Builder window will appear on top of the NetBeans window. Refer to the Figure 1.2 below. For more details on the integration of NetBeans and Scene Builder, refer to the following link: [https://docs.oracle.com/javafx/scenebuilder/1/use_java_ides/sb-with-nb.html](https://docs.oracle.com/javafx/scenebuilder/1/use_java_ides/sb-with-nb.html)
 
 
-Figure 1.4 - Opening FXML File in Scene Builder
+**Figure 1.1 - Opening FXML File from NetBeans IDE**
+
+![](https://docs.oracle.com/javafx/scenebuilder/1/use_java_ides/img/nb-open-or-edit.gif)
+
+**Figure 1.4 - Opening FXML File in Scene Builder**
+
+![](https://docs.oracle.com/javafx/scenebuilder/1/use_java_ides/img/nb-open-sb.gif)
 
 
 Project Use Cases?
@@ -49,9 +54,10 @@ Project Use Cases?
 **Schedule**
 
 My expectations for each checkpoint, while there will be three checkpoints before the completion of the project, are as follows:
-**1. Checkpoint 1:**
-**1. Checkpoint 2:**
-**1. Checkpoint 3:**
+1. Checkpoint 1: 
+2. Checkpoint 2: 
+3. Checkpoint 3: 
+
 Once I approach the final stages of my proposed project, my final project will look like …
 
 

@@ -52,7 +52,7 @@ These two technologies are able to be fully integrated as I have used them both 
 **Schedule**
 
 My expectations for each checkpoint, while there will be three checkpoints before the completion of the project, are as follows:
-* **Checkpoint 1:** Create Login Portal interface (username and password text fields, Submit button, etc.) and construct the layout for the dashboard / homepage. This may also include the full functionality of the buttons with redirection of pages but may be subject to be completed by Checkpoint based upon potnetial complications.
+* **Checkpoint 1:** Create Login Portal interface (username and password text fields, Submit button, etc.) and construct the layout for the dashboard / homepage. This may also include the full functionality of the buttons with redirection of pages but may be subject to be completed by Checkpoint based upon potential complications.
 * **Checkpoint 2:** Create and implement a database to withhold the potential account holder's information, create and test sample users with login authentications and storage in the database.
 * **Checkpoint 3:** Ensure that users can create accounts and login effectively (authentication = true), all buttons perform specified actions, give the overall interface a theme (color, consistent fonts, etc.), ensure that each page has its own URL, set up the notifications (e.g alert a account holder that they have been sent funds).
 

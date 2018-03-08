@@ -48,15 +48,13 @@ These two technologies are able to be fully integrated as I have used them both 
 ![](https://docs.oracle.com/javafx/scenebuilder/1/use_java_ides/img/nb-open-sb.gif)
 
 
-Project Use Cases?
-
 
 **Schedule**
 
 My expectations for each checkpoint, while there will be three checkpoints before the completion of the project, are as follows:
-1. Checkpoint 1: Create Login Portal interface (username and password text fields, Submit button, etc.) and construct the layout for the dashboard / homepage. This may also include the full functionality of the buttons with redirection of pages but may be subject to be completed by Checkpoint based upon potnetial complications.
-2. Checkpoint 2: Create and implement a database to withhold the potential account holder's information, create and test sample users with login authentications and storage in the database.
-3. Checkpoint 3: Ensure that users can create accounts and login effectively (authentication = true), all buttons perform specified actions, give the overall interface a theme (color, consistent fonts, etc.), ensure that each page has its own URL, set up the notifications (e.g alert a account holder that they have been sent funds).
+**Checkpoint 1:** Create Login Portal interface (username and password text fields, Submit button, etc.) and construct the layout for the dashboard / homepage. This may also include the full functionality of the buttons with redirection of pages but may be subject to be completed by Checkpoint based upon potnetial complications.
+**Checkpoint 2:** Create and implement a database to withhold the potential account holder's information, create and test sample users with login authentications and storage in the database.
+**Checkpoint 3:** Ensure that users can create accounts and login effectively (authentication = true), all buttons perform specified actions, give the overall interface a theme (color, consistent fonts, etc.), ensure that each page has its own URL, set up the notifications (e.g alert a account holder that they have been sent funds).
 
 Once I approach the final stages of my proposed project, my final project will look like something like a Venmo or a Cash application (if you are familiar with the two). The design will be of a simpler value but it is too early for me to speculate the major details of the final design.
 
@@ -64,5 +62,7 @@ Once I approach the final stages of my proposed project, my final project will l
 **Justification**
 
 My project can be seen as interesting because is creates a major convenience for many people who wish to send their family and friends money without the hassle of traveling to their local bank, Western Union, etc. This will save time and energy for many users.
+
 I don’t think my specific project is necessarily different than any existing applications as there are many money-sharing applications on the market currently, but I plan to differentiate my ideas from the specific components of the current apps on the market. The goal is to make the design, theme, slogan, operations, prompts, and overall project different as possible.
+
 I feel like the overall complexity of my project will create room for me to learn and better understand many different frameworks and topics of programming. I believe I will become comfortable with using server-based programs, databases, Spring MVC (if I am instructed to use it upon approval), HTML, and I will learn how to focus on human-computer interactions. There is definitely a lot of things I think I will learn and become better / more comfortable with!

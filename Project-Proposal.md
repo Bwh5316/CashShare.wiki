@@ -12,7 +12,7 @@ After an account has been created, the user will login using only their username
 * Profile (Edit Cover Photo, Edit Bio, etc.)
 * Send Funds
 * Add Friend
-* Notifications (e.g. Aaron sent you 0.00)
+* Notifications (e.g. Aaron sent you $20.00)
 * Settings (Privacy, Add Bank, Notifications, etc.)
 
 Beyond these operations, I do not know what other options I intend to offer but these are what I am expecting to have but they may be subject to change and be expanded upon over time.

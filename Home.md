@@ -1,1 +1,1 @@
-Welcome to the Cash-Share-Proposal.io wiki!
+Cash Share Wiki!
